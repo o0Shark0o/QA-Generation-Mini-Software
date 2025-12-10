@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 全局黑色背景 + 金色主题文字 */
+body {
+  @apply bg-black text-gray-200;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 滚动条黑金风格（高端细节） */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #D4AF37, #a07c23);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+/* 金色呼吸光 —— 按钮用 */
+@keyframes goldPulse {
+  0% { box-shadow: 0 0 8px rgba(212, 175, 55, 0.3); }
+  50% { box-shadow: 0 0 18px rgba(212, 175, 55, 0.7); }
+  100% { box-shadow: 0 0 8px rgba(212, 175, 55, 0.3); }
+}
+
+/* 卡片边框流光动画 */
+@keyframes goldBorderFlow {
+  0% {
+    border-color: rgba(212, 175, 55, 0.2);
+  }
+  50% {
+    border-color: rgba(212, 175, 55, 0.6);
+  }
+  100% {
+    border-color: rgba(212, 175, 55, 0.2);
+  }
+}
+
+/* 背景微渐变动效 */
+@keyframes subtleMove {
+  0% { background-position: 0% 0%; }
+  50% { background-position: 100% 100%; }
+  100% { background-position: 0% 0%; }
+}
